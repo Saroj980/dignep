@@ -136,20 +136,22 @@ export default function ContactPage() {
                 <div style={{ display: 'grid', gap: '20px' }}>
                   {[
                     { 
-                      t: 'Address & Location', 
-                      d: 'Dhangadhi -04, Nepal', 
+                      t: 'Address & Locations', 
+                      d: 'Subarna Marg, Buddhanagar - 10, New Baneshwor, Kathmandu • Dhangadhi -04, Nepal', 
                       i: <IconLocation />, 
                       c: 'var(--blue)' 
                     },
                     { 
                       t: 'Direct Email', 
-                      d: 'dignepaltechnologies@gmail.com', 
+                      d: 'contact@dignep.com',
+                      href: 'mailto:contact@dignep.com',
                       i: <IconEmail />, 
                       c: 'var(--green)' 
                     },
                     { 
                       t: 'Call or WhatsApp', 
-                      d: '+977 9828031562', 
+                      d: '+977 9828031562',
+                      href: 'tel:+9779828031562',
                       i: <IconPhone />, 
                       c: 'var(--navy)' 
                     }
@@ -177,27 +179,14 @@ export default function ContactPage() {
                       }}>{card.i}</div>
                       <div>
                         <h3 style={{ fontSize: '15px', fontWeight: '800', color: 'var(--navy-dark)', marginBottom: '4px' }}>{card.t}</h3>
-                        <p style={{ color: 'var(--text-body)', fontWeight: '600', fontSize: '16px' }}>{card.d}</p>
+                        {card.href ? (
+                          <a href={card.href} style={{ color: 'var(--text-body)', fontWeight: '600', fontSize: '16px', textDecoration: 'none' }}>{card.d}</a>
+                        ) : (
+                          <p style={{ color: 'var(--text-body)', fontWeight: '600', fontSize: '16px' }}>{card.d}</p>
+                        )}
                       </div>
                     </div>
                   ))}
-                </div>
-
-                {/* Working Hours */}
-                <div style={{ padding: '32px', background: 'var(--bg-navy)', borderRadius: '24px', border: '1px solid rgba(15,23,42,0.05)' }}>
-                  <h3 style={{ fontSize: '20px', fontWeight: '800', color: 'var(--navy-dark)', marginBottom: '18px' }}>Working Hours</h3>
-                  <div style={{ display: 'grid', gap: '14px' }}>
-                    {[
-                      { d: 'Sun - Fri', h: '9:00 AM - 6:00 PM' },
-                      { d: 'Saturday', h: 'Strategic Support Only' },
-                      { d: 'NOC Status', h: '24/7 Monitoring' }
-                    ].map((row, i) => (
-                      <div key={i} style={{ display: 'flex', justifyContent: 'space-between', paddingBottom: '10px', borderBottom: '1px solid rgba(15,23,42,0.08)' }}>
-                        <span style={{ fontWeight: '700', color: 'var(--navy-dark)', fontSize: '15px' }}>{row.d}</span>
-                        <span style={{ color: 'var(--text-muted)', fontSize: '15px' }}>{row.h}</span>
-                      </div>
-                    ))}
-                  </div>
                 </div>
               </div>
 

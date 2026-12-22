@@ -359,7 +359,7 @@ export default function ServicesPage() {
             </div>
             <div className="svc-cta-stats">
               {[
-                { val: '500+', label: 'Projects Delivered' },
+                { val: '50+', label: 'Products Delivered' },
                 { val: '99.9%', label: 'Uptime SLA' },
                 { val: '24/7', label: 'Expert Support' },
               ].map((s, i) => (

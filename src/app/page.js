@@ -190,12 +190,12 @@ export default function Home() {
             </div>
             <div className="hero-stats">
               <div className="stat-item">
-                <div className="stat-num">10<span>+</span></div>
-                <div className="stat-label">Years Tech Engineering</div>
+                <div className="stat-num">5<span>+</span></div>
+                <div className="stat-label">Years Tech Experience</div>
               </div>
               <div className="stat-item">
-                <div className="stat-num">500<span>+</span></div>
-                <div className="stat-label">Apps, AI &amp; Networks Built</div>
+                <div className="stat-num">50<span>+</span></div>
+                <div className="stat-label">Products &amp; Systems Built</div>
               </div>
               <div className="stat-item">
                 <div className="stat-num">99.9<span>%</span></div>
@@ -501,12 +501,12 @@ export default function Home() {
 
               <div className={styles.metricsGrid}>
                 <div className={`${styles.metricCard} ${styles.metricCardAccent}`}>
-                  <div className={styles.metricNum}>10<span>+</span></div>
-                  <div className={styles.metricLabel}>Years Engineering</div>
+                  <div className={styles.metricNum}>5<span>+</span></div>
+                  <div className={styles.metricLabel}>Years Experience</div>
                 </div>
                 <div className={styles.metricCard}>
-                  <div className={styles.metricNum}>500<span>+</span></div>
-                  <div className={styles.metricLabel}>Apps, Sites &amp; Nodes</div>
+                  <div className={styles.metricNum}>50<span>+</span></div>
+                  <div className={styles.metricLabel}>Products &amp; Apps</div>
                 </div>
                 <div className={styles.metricCard}>
                   <div className={styles.metricNum}>99.9<span>%</span></div>
@@ -806,6 +806,9 @@ export default function Home() {
                   <Link href="/contact" className="btn-primary">
                     Get Free Consultation →
                   </Link>
+                  <a href="mailto:contact@dignep.com" className="btn-secondary">
+                    ✉️ contact@dignep.com
+                  </a>
                   <a href="tel:9828031562" className="btn-secondary">
                     📞 Call: 9828031562
                   </a>

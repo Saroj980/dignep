@@ -25,6 +25,8 @@ export default function Footer() {
             <li><a href="/about">About DigNep</a></li>
             <li><a href="/training">Professional Training</a></li>
             <li><a href="/contact">Work With Us</a></li>
+            <li><a href="mailto:contact@dignep.com">contact@dignep.com</a></li>
+            <li><span style={{ fontSize: '13px', opacity: 0.8 }}>Subarna Marg, Buddhanagar - 10, New Baneshwor, Kathmandu • Dhangadhi -04</span></li>
           </ul>
         </div>
         <div className="footer-col">

@@ -1,10 +1,9 @@
 "use client";
-import React, { useEffect } from 'react';
+import React from 'react';
 import Link from 'next/link';
 import { RelatedBlogs } from '@/components/BlogComponents';
 import { blogs } from '@/data/blogs';
 
-// PROFESSIONAL VECTOR ICONS
 const IconServer = () => (
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" y1="6" x2="6" y2="6"/><line x1="6" y1="18" x2="6" y2="18"/></svg>
 );
@@ -25,87 +24,86 @@ const IconZap = () => (
 );
 
 export default function DataCenterServicePage() {
-  useEffect(() => {
-    const els = document.querySelectorAll('.fade-up, .fade-in-right');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.1 });
-    els.forEach(el => observer.observe(el));
-    return () => observer.disconnect();
-  }, []);
-
   return (
-    <main style={{background: '#fff', color: '#034EA2'}}>
+    <main style={{ background: '#fff', color: '#034EA2' }}>
       <div className="page active" id="page-service-datacenter">
-        
-        {/* ── 1. CORE HERO (FIXED SPACING) ── */}
-        <section className="dc-hero" style={{ padding: '180px 0 100px', position: 'relative', overflow: 'hidden', background: 'radial-gradient(circle at bottom left, #f0f9ff 0%, #ffffff 70%)', borderBottom: '1px solid #e2e8f0' }}>
-          <div style={{ position: 'absolute', right: '5%', top: '10%', width: '30%', height: '50%', background: 'radial-gradient(circle, rgba(16, 185, 129, 0.05) 0%, transparent 70%)' }}></div>
-          
-          <div className="container" style={{ position: 'relative', zIndex: 2 }}>
-            <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 0.8fr', gap: '60px', alignItems: 'center' }}>
-              <div className="fade-up">
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--green)', marginBottom: '24px' }}>
-                  <IconServer />
-                  <span style={{ fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase', fontSize: '12px' }}>Mission Critical Tier-Ready</span>
-                </div>
-                <h1 style={{ fontSize: 'clamp(2.5rem, 5vw, 4.5rem)', fontWeight: '900', lineHeight: '1', margin: '24px 0', color: '#034EA2' }}>
-                  The Heart of <br /><span style={{ color: 'var(--green)' }}>Digital Enterprise.</span>
-                </h1>
-                <p style={{ fontSize: '18px', color: '#64748b', maxWidth: '500px', lineHeight: '1.6' }}>
-                  We design and manage high-density data centers that ensure 99.999% uptime. From rack cooling to N+1 power redundancy.
-                </p>
-                <div style={{ marginTop: '40px', display: 'flex', gap: '16px' }}>
-                  <Link href="/contact" className="btn-primary" style={{ background: '#034EA2', color: '#fff', borderRadius: '12px' }}>Design My Data Center →</Link>
-                  <a href="#metrics" style={{ color: '#034EA2', textDecoration: 'none', fontWeight: '600', display: 'flex', alignItems: 'center', gap: '8px', borderBottom: '1px solid #cbd5e1' }}>View Uptime Metrics</a>
-                </div>
+
+        {/* ── 1. HERO ── */}
+        <section className="sp-hero">
+          <div className="sp-hero-bg-grid" />
+          <div className="container sp-hero-inner">
+            <div className="text-left">
+              <div className="section-tag why-tag mb-16" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                <IconServer />
+                <span>Tier-Ready Cloud &amp; Compute Hubs</span>
               </div>
-              <div className="fade-in-right dc-visual" style={{ position: 'relative' }}>
-                <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '32px', padding: '40px', position: 'relative', overflow: 'hidden', boxShadow: '0 20px 50px rgba(0,0,0,0.05)' }}>
-                  <img src="/bright-cloud-security.jpg" alt="Data Center" style={{ width: '100%', borderRadius: '16px' }} />
-                </div>
+              <h1 className="sp-hero-title">
+                High-Availability <span className="highlight">Data Centers</span><br />for Modern Workloads.
+              </h1>
+              <p className="sp-hero-desc">
+                Power AI clusters, SaaS platforms, and mission-critical enterprise applications with N+1 redundant power, precision cooling, and hybrid cloud interconnectivity.
+              </p>
+              <div className="hero-actions">
+                <Link href="/contact" className="btn-primary">Design Your Infrastructure →</Link>
+                <a href="#metrics" className="btn-secondary">View Uptime Metrics</a>
+              </div>
+            </div>
+
+            <div className="sp-hero-visual">
+              <div className="sp-hero-img-wrap">
+                <img src="/bright-cloud-security.jpg" alt="Modern Data Center &amp; Cloud Compute Hub" className="sp-hero-img" />
               </div>
             </div>
           </div>
         </section>
 
         {/* ── 2. PERFORMANCE METRICS STRIP ── */}
-        <div id="metrics" style={{ background: '#034EA2', padding: '40px 0', color: '#fff' }}>
-          <div className="container" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '40px', textAlign: 'center' }}>
-            {[
-              { val: '99.99%', label: 'Uptime SLA' },
-              { val: 'Tier III+', label: 'Design Standards' },
-              { val: '1.2 PUE', label: 'Power Efficiency' },
-              { val: '24/7/365', label: 'On-site Support' }
-            ].map((m, i) => (
-              <div key={i} className="fade-up">
-                <div style={{ fontSize: '28px', fontWeight: '900', color: 'var(--blue-light)' }}>{m.val}</div>
-                <div style={{ fontSize: '12px', opacity: 0.7, fontWeight: '700', textTransform: 'uppercase' }}>{m.label}</div>
-              </div>
-            ))}
+        <section id="metrics" style={{ background: 'linear-gradient(135deg, #021d40 0%, #034EA2 100%)', padding: '48px 0', color: '#fff' }}>
+          <div className="container">
+            <div className="grid-4-cols" style={{ textAlign: 'center', gap: '24px' }}>
+              {[
+                { val: '99.99%', label: 'Uptime SLA' },
+                { val: 'Tier III+', label: 'Design Standards' },
+                { val: '1.2 PUE', label: 'Power Efficiency' },
+                { val: '24/7/365', label: 'On-Site & Remote Ops' }
+              ].map((m, i) => (
+                <div key={i} style={{ padding: '16px', borderRadius: '16px', background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.1)' }}>
+                  <div style={{ fontSize: '30px', fontWeight: '900', color: '#44d8c9', marginBottom: '4px' }}>{m.val}</div>
+                  <div style={{ fontSize: '12px', opacity: 0.85, fontWeight: '700', textTransform: 'uppercase', letterSpacing: '0.06em' }}>{m.label}</div>
+                </div>
+              ))}
+            </div>
           </div>
-        </div>
+        </section>
 
         {/* ── 3. DATA CENTER CAPABILITIES ── */}
-        <section style={{ padding: '100px 0' }}>
+        <section style={{ padding: '96px 0', background: 'var(--bg-deep)' }}>
           <div className="container">
-            <div style={{ textAlign: 'center', marginBottom: '80px' }}>
-              <h2 style={{ fontSize: '40px', fontWeight: '900', color: '#034EA2' }}>Built for <span style={{ color: 'var(--green)' }}>Heavy Duty.</span></h2>
+            <div style={{ textAlign: 'center', maxWidth: '640px', margin: '0 auto 56px' }}>
+              <span className="section-tag">Core Capabilities</span>
+              <h2 className="section-title" style={{ marginTop: '12px' }}>
+                Built for <span className="highlight">AI, Cloud &amp; Scale.</span>
+              </h2>
+              <p className="section-subtitle" style={{ margin: '0 auto' }}>
+                Engineered to run demanding software workloads, private clouds, and GPU compute clusters with zero unplanned downtime.
+              </p>
             </div>
-            
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '30px' }}>
+
+            <div className="grid-3-cols" style={{ gap: '24px' }}>
               {[
-                { t: 'High-Density Racking', d: 'Optimization for AI clusters and high-draw hardware.', i: <IconServer /> },
-                { t: 'N+1 Power Systems', d: 'Uninterruptible power with dual-grid failover.', i: <IconZap /> },
-                { t: 'Precision Cooling', d: 'Smart thermal management to maintain peak performance.', i: <IconThermometer /> },
-                { t: 'Physical Security', d: 'Biometric access and 24/7 CCTV perimeter control.', i: <IconShield /> },
-                { t: 'Disaster Recovery', d: 'Real-time data mirroring and off-site backup hubs.', i: <IconDatabase /> },
-                { t: 'Network Fabric', d: 'Ultra-low latency fiber backbones within the DC.', i: <IconActivity /> }
+                { t: 'High-Density AI Racking', d: 'Rack power and thermal layouts optimized for GPU clusters and high-draw enterprise servers.', i: <IconServer /> },
+                { t: 'N+1 Power Redundancy', d: 'Dual-grid failover, smart UPS banks, and automated generator transfer for continuous power.', i: <IconZap /> },
+                { t: 'Precision Cooling', d: 'Smart hot/cold aisle containment and real-time thermal telemetry for peak hardware health.', i: <IconThermometer /> },
+                { t: 'Zero-Trust Physical Security', d: 'Biometric access control, cage isolation, and 24/7 monitored perimeter security.', i: <IconShield /> },
+                { t: 'Disaster Recovery & Backups', d: 'Real-time geo-replicated storage, snapshot automation, and rapid failover recovery.', i: <IconDatabase /> },
+                { t: 'Hybrid Cloud Interconnect', d: 'Low-latency fiber links connecting on-premise racks directly to AWS, Azure, and edge nodes.', i: <IconActivity /> }
               ].map((cap, i) => (
-                <div key={i} className="fade-up" style={{ padding: '40px', background: '#f8fafc', borderRadius: '24px', border: '1px solid #e2e8f0', transition: 'all 0.3s ease' }}>
-                  <div style={{ color: 'var(--green)', marginBottom: '24px' }}>{cap.i}</div>
-                  <h3 style={{ fontSize: '20px', fontWeight: '800', color: '#034EA2', marginBottom: '15px' }}>{cap.t}</h3>
-                  <p style={{ color: '#64748b', fontSize: '14px', lineHeight: '1.6' }}>{cap.d}</p>
+                <div key={i} style={{ padding: '32px', background: '#ffffff', borderRadius: '22px', border: '1px solid rgba(3, 78, 162, 0.08)', boxShadow: '0 8px 24px rgba(3, 78, 162, 0.04)' }}>
+                  <div style={{ width: '48px', height: '48px', borderRadius: '14px', background: 'rgba(20, 184, 166, 0.12)', color: 'var(--green-dark)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '20px' }}>
+                    {cap.i}
+                  </div>
+                  <h3 style={{ fontSize: '19px', fontWeight: '800', color: 'var(--navy-dark)', marginBottom: '10px' }}>{cap.t}</h3>
+                  <p style={{ color: 'var(--text-body)', fontSize: '14.5px', lineHeight: '1.65' }}>{cap.d}</p>
                 </div>
               ))}
             </div>
@@ -113,22 +111,24 @@ export default function DataCenterServicePage() {
         </section>
 
         {/* ── 4. CTA ── */}
-        <section style={{ padding: '120px 0', textAlign: 'center' }}>
+        <section style={{ padding: '80px 0', background: 'var(--white)' }}>
           <div className="container">
-            <div style={{ maxWidth: '900px', margin: '0 auto', background: '#f8fafc', padding: '80px 40px', borderRadius: '40px', border: '1px solid #e2e8f0' }}>
-              <h2 style={{ fontSize: '40px', fontWeight: '900', color: '#034EA2', marginBottom: '20px' }}>Your Data <span style={{ color: 'var(--green)' }}>Deserves</span> Better.</h2>
-              <p style={{ color: '#64748b', marginBottom: '40px', fontSize: '18px' }}>
-                Don't settle for "okay" uptime. Let's build a data center that never sleeps.
+            <div style={{ borderRadius: '32px', padding: '64px 36px', background: 'linear-gradient(135deg, #021d40 0%, #034EA2 65%, #063970 100%)', textAlign: 'center', color: '#fff', boxShadow: '0 24px 60px rgba(2, 36, 77, 0.18)' }}>
+              <h2 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.5rem)', fontWeight: '900', marginBottom: '16px' }}>
+                Ready to Scale Your <span style={{ color: '#44d8c9' }}>Compute &amp; Cloud?</span>
+              </h2>
+              <p style={{ color: 'rgba(226, 232, 240, 0.9)', maxWidth: '600px', margin: '0 auto 32px', fontSize: '16.5px', lineHeight: '1.7' }}>
+                Speak with our infrastructure architects to design a resilient, energy-efficient data center or hybrid cloud setup tailored to your workloads.
               </p>
-              <Link href="/contact" className="btn-primary" style={{ background: 'var(--green)', color: '#034EA2', padding: '18px 50px', fontSize: '18px', borderRadius: '12px', border: 'none' }}>Consult DC Specialist →</Link>
+              <Link href="/contact" className="btn-primary">Consult an Architect →</Link>
             </div>
           </div>
         </section>
 
         {/* ── 5. RELATED BLOGS ── */}
-        <RelatedBlogs 
-          blogs={blogs.filter(b => b.service === 'data-center')} 
-          serviceName="Data Center" 
+        <RelatedBlogs
+          blogs={blogs.filter(b => b.service === 'data-center')}
+          serviceName="Data Center"
         />
 
       </div>

@@ -3,6 +3,8 @@
   flex-direction: column;
   align-items: center;
   width: 100%;
+  overflow: hidden;
+  padding: 4px 0;
 }
 
 .stage {
@@ -117,20 +119,46 @@
   text-align: center;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 1024px) {
   .stage {
-    min-height: 320px;
+    min-height: 360px;
   }
   .phoneImg {
-    height: 300px;
+    height: 340px;
+  }
+}
+
+@media (max-width: 640px) {
+  .stage {
+    min-height: 270px;
+  }
+  .phoneImg {
+    height: 260px;
   }
   .phoneLeft {
-    margin-right: -56px;
+    margin-right: -46px;
     transform: scale(0.76);
   }
   .phoneRight {
-    margin-left: -56px;
+    margin-left: -46px;
     transform: scale(0.76);
+  }
+}
+
+@media (max-width: 420px) {
+  .stage {
+    min-height: 240px;
+  }
+  .phoneImg {
+    height: 225px;
+  }
+  .phoneLeft {
+    margin-right: -52px;
+    transform: scale(0.72);
+  }
+  .phoneRight {
+    margin-left: -52px;
+    transform: scale(0.72);
   }
 }
 
