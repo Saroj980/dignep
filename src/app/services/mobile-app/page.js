@@ -1,6 +1,7 @@
 "use client";
 import React, { useEffect } from 'react';
 import Link from 'next/link';
+import MobilePhoneShowcase from '@/components/MobilePhoneShowcase';
 import { RelatedBlogs } from '@/components/BlogComponents';
 import { blogs } from '@/data/blogs';
 
@@ -52,17 +53,7 @@ export default function MobileAppDevelopmentServicePage() {
               </div>
             </div>
             <div className="fade-up sp-hero-visual">
-              <div style={{ background: 'var(--navy)', padding: '30px', borderRadius: '24px', boxShadow: 'var(--shadow-lg)', color: '#fff', fontFamily: 'monospace', fontSize: '14px', position: 'relative' }}>
-                <div style={{ display: 'flex', gap: '8px', marginBottom: '20px' }}>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ff5f56' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ffbd2e' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#27c93f' }}></div>
-                </div>
-                <div style={{ color: 'var(--blue-light)' }}>// Mobile App Core</div>
-                <div style={{ marginTop: '10px' }}><span style={{ color: 'var(--green)' }}>const</span> mobileApp = <span style={{ color: 'var(--blue-light)' }}>new</span> EnterpriseApp();</div>
-                <div style={{ paddingLeft: '20px' }}>mobileApp.platforms = [<span style={{ color: 'var(--blue-light)' }}>"iOS"</span>, <span style={{ color: 'var(--blue-light)' }}>"Android"</span>];</div>
-                <div style={{ paddingLeft: '20px' }}>mobileApp.build();</div>
-              </div>
+              <MobilePhoneShowcase />
             </div>
           </div>
         </section>
@@ -93,7 +84,7 @@ export default function MobileAppDevelopmentServicePage() {
           <div className="container">
             <div className="grid-split-hero">
               <div className="fade-up">
-                <img src="/mobile-app-studio.png" alt="App Workspace" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
+                <img src="/bright-mobile-app.jpg" alt="Mobile App UI Showcase" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
               </div>
               <div className="fade-up text-left">
                 <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '30px' }}>Empowering <span className="highlight">Mobile Experiences</span></h2>

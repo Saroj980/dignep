@@ -54,7 +54,7 @@ export default function SecurityServicePage() {
             </div>
             <div className="fade-in-right sp-hero-visual">
               <div className="sp-hero-img-frame">
-                <img src="/cyber-security.png" alt="Security SOC" className="sp-hero-img" />
+                <img src="/bright-cloud-security.jpg" alt="Cyber Security & Protection" className="sp-hero-img" />
               </div>
             </div>
           </div>
@@ -108,7 +108,7 @@ export default function SecurityServicePage() {
               </div>
               <div className="fade-up sp-hero-visual">
                 <div className="sp-hero-img-frame">
-                   <img src="/cyber-security.png" alt="Security SOC" className="sp-hero-img" />
+                   <img src="/bright-cloud-security.jpg" alt="Cyber Security & Protection" className="sp-hero-img" />
                 </div>
                 <div style={{ position: 'absolute', top: '20px', right: '20px', background: '#f43f5e', color: '#fff', padding: '10px 20px', borderRadius: '100px', fontSize: '12px', fontWeight: '800', animation: 'pulse 2s infinite', zIndex: 3 }}>LIVE THREAT MAP</div>
               </div>

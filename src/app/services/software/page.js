@@ -55,19 +55,8 @@ export default function SoftwareServicePage() {
               </div>
             </div>
             <div className="fade-up sp-hero-visual">
-              <div style={{ background: 'var(--navy)', padding: '30px', borderRadius: '24px', boxShadow: 'var(--shadow-lg)', color: '#fff', fontFamily: 'monospace', fontSize: '14px', position: 'relative' }}>
-                <div style={{ display: 'flex', gap: '8px', marginBottom: '20px' }}>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ff5f56' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ffbd2e' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#27c93f' }}></div>
-                </div>
-                <div style={{ color: 'var(--blue-light)' }}>// DigNep Software Architecture</div>
-                <div style={{ marginTop: '10px' }}><span style={{ color: 'var(--green)' }}>class</span> Infrastructure <span style={{ color: 'var(--blue-light)' }}>{ '{' }</span></div>
-                <div style={{ paddingLeft: '20px' }}>constructor() { '{' }</div>
-                <div style={{ paddingLeft: '40px' }}><span style={{ color: 'var(--green)' }}>this</span>.security = <span style={{ color: 'var(--blue-light)' }}>"Enterprise"</span>;</div>
-                <div style={{ paddingLeft: '40px' }}><span style={{ color: 'var(--green)' }}>this</span>.scaling = <span style={{ color: 'var(--blue-light)' }}>"Infinite"</span>;</div>
-                <div style={{ paddingLeft: '20px' }}>{ '}' }</div>
-                <div style={{ marginTop: '10px' }}>{ '}' }</div>
+              <div className="sp-hero-img-wrap">
+                <img src="/bright-software-web.jpg" alt="Software &amp; Web Platforms" className="sp-hero-img" />
               </div>
             </div>
           </div>
@@ -99,7 +88,7 @@ export default function SoftwareServicePage() {
           <div className="container">
             <div className="grid-split-hero">
               <div className="fade-up">
-                <img src="/web-dev-workspace.png" alt="OCC Dashboard" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
+                <img src="/bright-software-web.jpg" alt="Web Platforms & SaaS Dashboards" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
               </div>
               <div className="fade-up text-left">
                 <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '30px' }}>Built for <span className="highlight">Mission-Critical</span> Visibility.</h2>

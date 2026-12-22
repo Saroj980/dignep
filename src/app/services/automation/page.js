@@ -52,18 +52,8 @@ export default function AutomationServicePage() {
               </div>
             </div>
             <div className="fade-up sp-hero-visual">
-              <div style={{ background: 'var(--navy)', padding: '30px', borderRadius: '24px', boxShadow: 'var(--shadow-lg)', color: '#fff', fontFamily: 'monospace', fontSize: '14px', position: 'relative' }}>
-                <div style={{ display: 'flex', gap: '8px', marginBottom: '20px' }}>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ff5f56' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ffbd2e' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#27c93f' }}></div>
-                </div>
-                <div style={{ color: 'var(--blue-light)' }}>// DigNep Automation System</div>
-                <div style={{ marginTop: '10px' }}><span style={{ color: 'var(--green)' }}>const</span> deployPipeline = <span style={{ color: 'var(--blue-light)' }}>() =&gt;</span> { '{' }</div>
-                <div style={{ paddingLeft: '20px' }}><span style={{ color: 'var(--blue-light)' }}>build()</span>;</div>
-                <div style={{ paddingLeft: '20px' }}><span style={{ color: 'var(--blue-light)' }}>test()</span>;</div>
-                <div style={{ paddingLeft: '20px' }}><span style={{ color: 'var(--blue-light)' }}>deploy({ '{' } env: "production", zeroDowntime: true { '}' })</span>;</div>
-                <div style={{ marginTop: '10px' }}>{ '}' }</div>
+              <div className="sp-hero-img-wrap">
+                <img src="/bright-ai-automation.jpg" alt="APIs, DevOps &amp; Automation" className="sp-hero-img" />
               </div>
             </div>
           </div>
@@ -95,7 +85,7 @@ export default function AutomationServicePage() {
           <div className="container">
             <div className="grid-split-hero">
               <div className="fade-up">
-                <img src="/cyber-security.png" alt="Automation Workspace" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
+                <img src="/bright-ai-automation.jpg" alt="APIs & Workflow Automation" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
               </div>
               <div className="fade-up text-left">
                 <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '30px' }}>Fast. Reliable. <span className="highlight">Automated.</span></h2>

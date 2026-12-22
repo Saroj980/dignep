@@ -56,7 +56,7 @@ export default function SocNocServicePage() {
             </div>
             <div className="fade-in-right sp-hero-visual">
               <div className="sp-hero-img-frame">
-                <img src="/tech-hub.png" alt="SOC & NOC Services" className="sp-hero-img" />
+                <img src="/bright-cloud-security.jpg" alt="SOC & NOC Services" className="sp-hero-img" />
               </div>
             </div>
           </div>
@@ -86,7 +86,7 @@ export default function SocNocServicePage() {
           <div className="container">
             <div className="grid-split-hero" style={{ alignItems: 'center' }}>
               <div className="fade-up">
-                <img src="/data-center-featured.png" alt="SOC & NOC Control Room" style={{ width: '100%', borderRadius: '40px', boxShadow: 'var(--shadow-lg)' }} />
+                <img src="/bright-cloud-security.jpg" alt="SOC & NOC Control Room" style={{ width: '100%', borderRadius: '40px', boxShadow: 'var(--shadow-lg)' }} />
               </div>
               <div className="fade-up text-left">
                 <h2 className="section-title" style={{ textAlign: 'left' }}>Absolute Control, <br /><span className="highlight">Complete</span> Vigilance.</h2>

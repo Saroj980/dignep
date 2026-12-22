@@ -664,10 +664,10 @@ nav.vanished {
    SERVICE PAGE TEMPLATE (sp-) STYLES
    ═══════════════════════════════════════ */
 .sp-hero {
-  padding: 180px 0 100px;
+  padding: 160px 0 90px;
   background: var(--bg-deep);
   position: relative;
-  overflow: hidden;
+  overflow-x: clip;
 }
 
 .sp-hero-bg-grid {
@@ -4424,5 +4424,100 @@ footer {
     left: 12px;
     font-size: 11px;
     padding: 7px 12px;
+  }
+}
+
+/* ═══════════════════════════════════════
+   SERVICE HERO VISUAL & PORTRAIT HOVER
+   ═══════════════════════════════════════ */
+.sp-hero-img-wrap {
+  position: relative;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(2, 36, 77, 0.12);
+  overflow: hidden;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s ease;
+}
+
+.sp-hero-img-wrap .sp-hero-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sp-hero-img-wrap:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 64px rgba(3, 78, 162, 0.18);
+}
+
+.sp-hero-img-wrap:hover .sp-hero-img {
+  transform: scale(1.03);
+}
+
+.sp-hero-portrait {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto;
+  padding: 12px 0;
+  background: transparent;
+  animation: spFloat 5s ease-in-out infinite;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sp-hero-portrait-img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 460px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 38px rgba(3, 78, 162, 0.18));
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), filter 0.45s ease;
+}
+
+.sp-hero-portrait:hover {
+  animation-play-state: paused;
+  transform: translateY(-10px);
+}
+
+.sp-hero-portrait:hover .sp-hero-portrait-img {
+  transform: scale(1.03);
+  filter: drop-shadow(0 32px 58px rgba(20, 184, 166, 0.28));
+}
+
+.sp-portrait-badge {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(20, 184, 166, 0.35);
+  color: #023871;
+  font-size: 12.5px;
+  font-weight: 800;
+  white-space: nowrap;
+  box-shadow: 0 12px 28px rgba(3, 78, 162, 0.15);
+  transition: transform 0.35s ease;
+}
+
+.sp-hero-portrait:hover .sp-portrait-badge {
+  transform: translateX(-50%) translateY(-4px);
+}
+
+@keyframes spFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
   }
 }

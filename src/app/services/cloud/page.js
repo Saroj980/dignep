@@ -53,7 +53,7 @@ export default function CloudServicePage() {
             </div>
             <div className="fade-in-right sp-hero-visual">
               <div className="sp-hero-img-frame">
-                <img src="/ai-data-hub.png" alt="Cloud Infrastructure" className="sp-hero-img" />
+                <img src="/bright-cloud-security.jpg" alt="Cloud Infrastructure" className="sp-hero-img" />
               </div>
             </div>
           </div>
@@ -83,7 +83,7 @@ export default function CloudServicePage() {
           <div className="container">
             <div className="grid-split-hero">
               <div className="fade-up">
-                <img src="/ai-data-hub.png" alt="Cloud Infrastructure" style={{ width: '100%', borderRadius: '40px', boxShadow: 'var(--shadow-lg)' }} />
+                <img src="/bright-cloud-security.jpg" alt="Cloud Infrastructure" style={{ width: '100%', borderRadius: '40px', boxShadow: 'var(--shadow-lg)' }} />
               </div>
               <div className="fade-up text-left">
                 <h2 className="section-title" style={{ textAlign: 'left' }}>Your Data, <br /><span className="highlight">Everywhere.</span> Securely.</h2>

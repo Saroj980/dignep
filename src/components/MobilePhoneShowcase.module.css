@@ -1,0 +1,136 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.stage {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  padding-top: 12px;
+  min-height: 410px;
+}
+
+.phoneBtn {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  transform-origin: bottom center;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.45s ease, filter 0.45s ease;
+}
+
+.phoneImg {
+  display: block;
+  width: auto;
+  height: 390px;
+  object-fit: contain;
+  pointer-events: none;
+  transition: filter 0.4s ease;
+}
+
+.phoneLeft {
+  z-index: 2;
+  margin-right: -48px;
+  transform: scale(0.82);
+  opacity: 0.9;
+}
+
+.phoneLeft .phoneImg,
+.phoneRight .phoneImg {
+  filter: drop-shadow(0 16px 30px rgba(3, 78, 162, 0.14));
+}
+
+.phoneLeft:hover {
+  transform: scale(0.86) translateY(-6px);
+  opacity: 1;
+}
+
+.phoneCenter {
+  z-index: 3;
+  transform: scale(1);
+  opacity: 1;
+  cursor: default;
+}
+
+.phoneCenter .phoneImg {
+  filter: drop-shadow(0 24px 44px rgba(3, 78, 162, 0.22));
+}
+
+.phoneCenter:hover {
+  transform: scale(1.02) translateY(-4px);
+}
+
+.phoneRight {
+  z-index: 2;
+  margin-left: -48px;
+  transform: scale(0.82);
+  opacity: 0.9;
+}
+
+.phoneRight:hover {
+  transform: scale(0.86) translateY(-6px);
+  opacity: 1;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.arrowBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(3, 78, 162, 0.16);
+  background: #ffffff;
+  color: #034ea2;
+  font-size: 15px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(3, 78, 162, 0.08);
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.arrowBtn:hover {
+  background: #034ea2;
+  color: #ffffff;
+  transform: scale(1.06);
+}
+
+.activeLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: #023871;
+  min-width: 170px;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .stage {
+    min-height: 320px;
+  }
+  .phoneImg {
+    height: 300px;
+  }
+  .phoneLeft {
+    margin-right: -56px;
+    transform: scale(0.76);
+  }
+  .phoneRight {
+    margin-left: -56px;
+    transform: scale(0.76);
+  }
+}
+

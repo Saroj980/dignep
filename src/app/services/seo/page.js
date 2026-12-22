@@ -52,17 +52,8 @@ export default function SEOAndGrowthServicePage() {
               </div>
             </div>
             <div className="fade-up sp-hero-visual">
-              <div style={{ background: 'var(--navy)', padding: '30px', borderRadius: '24px', boxShadow: 'var(--shadow-lg)', color: '#fff', fontFamily: 'monospace', fontSize: '14px', position: 'relative' }}>
-                <div style={{ display: 'flex', gap: '8px', marginBottom: '20px' }}>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ff5f56' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ffbd2e' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#27c93f' }}></div>
-                </div>
-                <div style={{ color: 'var(--blue-light)' }}>// SEO Insights</div>
-                <div style={{ marginTop: '10px' }}><span style={{ color: 'var(--green)' }}>const</span> rankings = <span style={{ color: 'var(--blue-light)' }}>new</span> SearchOptimization();</div>
-                <div style={{ paddingLeft: '20px' }}>rankings.targetKeywords([<span style={{ color: 'var(--blue-light)' }}>"IT Solutions"</span>, <span style={{ color: 'var(--blue-light)' }}>"Networking"</span>]);</div>
-                <div style={{ paddingLeft: '20px' }}>rankings.optimizeMetadata();</div>
-                <div style={{ paddingLeft: '20px' }}>rankings.trackResults();</div>
+              <div className="sp-hero-img-wrap">
+                <img src="/bright-seo-marketing.jpg" alt="SEO &amp; Organic Growth" className="sp-hero-img" />
               </div>
             </div>
           </div>
@@ -94,7 +85,7 @@ export default function SEOAndGrowthServicePage() {
           <div className="container">
             <div className="grid-split-hero">
               <div className="fade-up">
-                <img src="/cyber-security.png" alt="SEO Framework" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
+                <img src="/bright-seo-marketing.jpg" alt="SEO & Digital Growth Analytics" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
               </div>
               <div className="fade-up text-left">
                 <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '30px' }}>Rank Higher. <span className="highlight">Scale Faster.</span></h2>

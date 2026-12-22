@@ -6,34 +6,34 @@ import TechEcosystemAnimation from "@/components/TechEcosystemAnimation";
 
 const SLIDES = [
   {
-    url: "/banner-ai-intelligence.jpg",
+    url: "/bright-software-web.jpg",
+    badge: "Full-Stack Software & Digital Products",
+    title: <>Engineering <span className="highlight">Software,</span><br />AI &amp; Digital Products</>,
+    desc: "Turn ambitious ideas into scalable SaaS platforms, custom business software, high-converting websites, and mobile apps for any industry."
+  },
+  {
+    url: "/bright-ai-automation.jpg",
     badge: "AI & Intelligent Automation",
     title: <>Building <span className="highlight">Intelligent</span><br />AI &amp; Data Systems</>,
-    desc: "Deploy custom AI agents, predictive analytics, and machine learning pipelines engineered to automate workflows and accelerate enterprise decisions."
+    desc: "Deploy custom AI agents, predictive analytics, and machine learning pipelines engineered to automate workflows and accelerate decisions."
   },
   {
-    url: "/web-dev-workspace.png",
-    badge: "Custom Software & Websites",
-    title: <>Engineering <span className="highlight">Modern</span><br />Software &amp; Websites</>,
-    desc: "From high-converting Next.js websites and e-commerce storefronts to custom SaaS platforms and enterprise dashboards — built for speed and scale."
-  },
-  {
-    url: "/mobile-app-studio.png",
+    url: "/bright-mobile-app.jpg",
     badge: "Mobile & Enterprise Applications",
     title: <>Designing <span className="highlight">Seamless</span><br />Mobile &amp; App Experiences</>,
     desc: "Native and cross-platform iOS, Android, and desktop applications crafted with intuitive UI/UX, offline resilience, and real-time sync."
   },
   {
-    url: "/banner-software-apps.jpg",
-    badge: "API Engineering & Integrations",
-    title: <>Connecting <span className="highlight">Scalable</span><br />APIs &amp; Microservices</>,
-    desc: "Architect secure REST and GraphQL APIs, real-time webhooks, and seamless third-party cloud integrations that unify your entire software stack."
+    url: "/bright-seo-marketing.jpg",
+    badge: "Websites, SEO & Digital Growth",
+    title: <>Crafting <span className="highlight">Modern</span><br />Web &amp; Growth Platforms</>,
+    desc: "Fast, SEO-ready Next.js websites, customer portals, and e-commerce storefronts designed to convert visitors and scale effortlessly."
   },
   {
-    url: "/banner-network-infra.jpg",
-    badge: "Networking, Cloud & Security",
-    title: <>Powering <span className="highlight">Resilient</span><br />Network Infrastructure</>,
-    desc: "Enterprise-grade networking, multi-cloud architecture, Zero-Trust cybersecurity, and 24/7 SOC/NOC operations with guaranteed uptime."
+    url: "/bright-cloud-security.jpg",
+    badge: "APIs, Cloud & Cyber Security",
+    title: <>Powering <span className="highlight">Connected</span><br />APIs, Cloud &amp; Networks</>,
+    desc: "Scalable REST & GraphQL APIs, AWS/Azure cloud architecture, Zero-Trust cybersecurity, and resilient enterprise networking."
   }
 ];
 
@@ -339,8 +339,8 @@ export default function Home() {
             <div className={styles.splitGrid}>
               <div className={styles.mediaFrame}>
                 <img
-                  src="/banner-software-apps.jpg"
-                  alt="Custom Software, Websites & Mobile Applications"
+                  src="/bright-software-web.jpg"
+                  alt="Custom Software, Websites & SaaS Dashboards"
                   className={styles.mediaImg}
                 />
                 <div className={styles.floatPill}>
@@ -376,16 +376,16 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ── VISUAL SECTION 2 (DARK TECH): AI & API ECOSYSTEMS ── */}
-        <section className={styles.darkShowcase}>
-          <div className={styles.container} style={{ position: "relative", zIndex: 2 }}>
+        {/* ── VISUAL SECTION 2: AI & API ECOSYSTEMS ── */}
+        <section className={`${styles.section} ${styles.sectionAlt}`}>
+          <div className={styles.container}>
             <div className={styles.splitGrid}>
               <div>
-                <span className={`${styles.tag} ${styles.tagDark}`}>AI &amp; Connected APIs</span>
-                <h2 className={`${styles.splitTitle} ${styles.splitTitleDark}`}>
-                  Intelligent <span style={{ color: "#44d8c9" }}>AI Workflows</span> &amp; APIs
+                <span className={`${styles.tag} ${styles.tagTeal}`}>AI &amp; Connected APIs</span>
+                <h2 className={styles.splitTitle}>
+                  Intelligent <span className={styles.headingAccent}>AI Workflows</span> &amp; APIs
                 </h2>
-                <p className={`${styles.splitDesc} ${styles.splitDescDark}`}>
+                <p className={styles.splitDesc}>
                   Supercharge your applications with production-grade AI models and rock-solid APIs. We connect your databases, CRMs, payment gateways, and AI copilots through secure, low-latency microservices.
                 </p>
                 <div className={styles.featureList}>
@@ -394,8 +394,8 @@ export default function Home() {
                     "High-throughput REST, GraphQL & webhook API architectures.",
                     "Automated testing, rate-limiting, OAuth2 security & observability."
                   ].map((text, i) => (
-                    <div key={i} className={styles.darkFeature}>
-                      <span className={styles.darkCheck}>✓</span>
+                    <div key={i} className={styles.lightFeature} style={{ background: "#ffffff" }}>
+                      <span className={styles.lightCheck}>✓</span>
                       <span>{text}</span>
                     </div>
                   ))}
@@ -404,9 +404,9 @@ export default function Home() {
                   Explore AI &amp; API Engineering →
                 </Link>
               </div>
-              <div className={`${styles.mediaFrame} ${styles.mediaFrameDark}`}>
+              <div className={styles.mediaFrame}>
                 <img
-                  src="/banner-ai-intelligence.jpg"
+                  src="/bright-ai-automation.jpg"
                   alt="AI Intelligence & API Architecture"
                   className={styles.mediaImg}
                 />
@@ -419,34 +419,34 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ── VISUAL SECTION 3: NETWORKING, CLOUD & CYBER SECURITY ── */}
+        {/* ── VISUAL SECTION 3: MOBILE APPS, CLOUD & SECURITY ── */}
         <section className={`${styles.section} ${styles.sectionWhite}`}>
           <div className={styles.container}>
             <div className={styles.splitGrid}>
               <div className={styles.mediaFrame}>
                 <img
-                  src="/banner-network-infra.jpg"
-                  alt="Enterprise Networking, Cloud & Cyber Security"
+                  src="/bright-mobile-app.jpg"
+                  alt="Mobile App UI & Cross-Platform Development"
                   className={styles.mediaImg}
                 />
                 <div className={styles.floatPill}>
                   <span className={styles.floatDot}></span>
-                  99.9% Uptime • 24/7 SOC &amp; NOC
+                  iOS &amp; Android • Cloud-Backed • 99.9% SLA
                 </div>
               </div>
               <div>
-                <span className={styles.tag}>Infrastructure &amp; Defense</span>
+                <span className={styles.tag}>Mobile &amp; Cloud Scale</span>
                 <h2 className={styles.splitTitle}>
-                  Enterprise <span className={styles.headingAccent}>Networking</span> &amp; Cyber Security
+                  Mobile <span className={styles.headingAccent}>Applications</span> &amp; Cloud Security
                 </h2>
                 <p className={styles.splitDesc}>
-                  Keep every application, API, and branch office connected and protected. We engineer redundant multi-cloud networks, Zero-Trust firewalls, and round-the-clock SOC/NOC visibility.
+                  Launch sleek mobile apps backed by resilient cloud infrastructure and Zero-Trust security. From consumer apps to enterprise field portals, we keep every user connected and protected.
                 </p>
                 <div className={styles.featureList}>
                   {[
-                    "High-density server hubs, SD-WAN & multi-cloud networking.",
-                    "Zero-Trust access perimeters & next-generation firewall defense.",
-                    "24/7/365 proactive SOC/NOC monitoring with rapid incident response."
+                    "Native & cross-platform iOS and Android app experiences.",
+                    "AWS & Azure cloud hosting with automated scaling & CI/CD.",
+                    "Zero-Trust security perimeters & 24/7 proactive monitoring."
                   ].map((text, i) => (
                     <div key={i} className={styles.lightFeature}>
                       <span className={styles.lightCheck}>✓</span>
@@ -454,8 +454,8 @@ export default function Home() {
                     </div>
                   ))}
                 </div>
-                <Link href="/services/security" className="btn-primary">
-                  Explore Network &amp; Security →
+                <Link href="/services/mobile-app" className="btn-primary">
+                  Explore Mobile &amp; Cloud →
                 </Link>
               </div>
             </div>
@@ -729,7 +729,7 @@ export default function Home() {
                 <div>
                   <div className={styles.stars}>★★★★★</div>
                   <p className={styles.testimonialText}>
-                    &quot;DigNep completely transformed our office network infrastructure. The team was professional, efficient, and the new system has dramatically improved our productivity. Their support is outstanding.&quot;
+                    &quot;DigNep built our custom SaaS operations platform and automated our reporting with AI workflows. Delivery was fast, clean, and cut our manual processing time in half.&quot;
                   </p>
                 </div>
                 <div className={styles.authorRow}>

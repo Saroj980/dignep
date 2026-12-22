@@ -60,7 +60,7 @@ export default function NetworkingServicePage() {
             </div>
             <div className="fade-in-right sp-hero-visual">
               <div className="sp-hero-img-frame">
-                <img src="/server-rack.png" alt="Networking" className="sp-hero-img" />
+                <img src="/bright-cloud-security.jpg" alt="Enterprise Networking" className="sp-hero-img" />
               </div>
               <div style={{ position: 'absolute', bottom: '-20px', left: '-20px', background: '#fff', border: '1px solid var(--blue)', padding: '15px 25px', borderRadius: '8px', boxShadow: 'var(--shadow-md)', zIndex: 10 }}>
                 <div style={{ fontSize: '10px', color: 'var(--blue)', fontWeight: '800' }}>STATUS: OPTIMAL</div>

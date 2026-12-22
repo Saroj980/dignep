@@ -57,7 +57,7 @@ export default function AIServicePage() {
             </div>
             <div className="fade-in-right sp-hero-visual">
               <div className="sp-hero-img-frame">
-                <img src="/ai-data-hub.png" alt="AI Intelligence" className="sp-hero-img" />
+                <img src="/bright-ai-automation.jpg" alt="AI Intelligence & Automation" className="sp-hero-img" />
               </div>
               <div style={{ position: 'absolute', bottom: '-20px', left: '-20px', background: '#fff', border: '1px solid var(--green)', padding: '15px 25px', borderRadius: '8px', boxShadow: '0 10px 30px rgba(0,0,0,0.1)', zIndex: 10 }}>
                 <div style={{ fontSize: '10px', color: 'var(--green-dark)', fontWeight: '800' }}>INFERENCE: ACTIVE</div>

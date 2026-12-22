@@ -49,17 +49,8 @@ export default function SocialMediaMarketingServicePage() {
               </div>
             </div>
             <div className="fade-up sp-hero-visual">
-              <div style={{ background: 'var(--navy)', padding: '30px', borderRadius: '24px', boxShadow: 'var(--shadow-lg)', color: '#fff', fontFamily: 'monospace', fontSize: '14px', position: 'relative' }}>
-                <div style={{ display: 'flex', gap: '8px', marginBottom: '20px' }}>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ff5f56' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ffbd2e' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#27c93f' }}></div>
-                </div>
-                <div style={{ color: 'var(--blue-light)' }}>// Marketing Dynamics</div>
-                <div style={{ marginTop: '10px' }}><span style={{ color: 'var(--green)' }}>const</span> campaign = <span style={{ color: 'var(--blue-light)' }}>new</span> MarketingCampaign();</div>
-                <div style={{ paddingLeft: '20px' }}>campaign.setTargetAudience(<span style={{ color: 'var(--blue-light)' }}>"Global"</span>);</div>
-                <div style={{ paddingLeft: '20px' }}>campaign.setROI(<span style={{ color: 'var(--blue-light)' }}>"Maximum"</span>);</div>
-                <div style={{ paddingLeft: '20px' }}>campaign.launch();</div>
+              <div className="sp-hero-img-wrap">
+                <img src="/bright-seo-marketing.jpg" alt="Social Media &amp; Growth Marketing" className="sp-hero-img" />
               </div>
             </div>
           </div>
@@ -91,7 +82,7 @@ export default function SocialMediaMarketingServicePage() {
           <div className="container">
             <div className="grid-split-hero">
               <div className="fade-up">
-                <img src="/ai-data-hub.png" alt="Marketing Hub" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
+                <img src="/bright-seo-marketing.jpg" alt="Social Media & Digital Growth" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
               </div>
               <div className="fade-up text-left">
                 <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '30px' }}>Build a Stronger <span className="highlight">Digital Presence</span></h2>

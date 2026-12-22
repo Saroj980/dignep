@@ -29,15 +29,15 @@ const IconZap = () => (
 );
 
 const services = [
-  { icon: <IconNetwork />, title: 'Network Infrastructure', desc: 'Designing scalable and resilient network architectures for enterprise demands.', href: '/services/networking' },
-  { icon: <IconSecurity />, title: 'Cybersecurity', desc: 'Advanced protection against modern cyber threats and intrusions.', href: '/services/security' },
-  { icon: <IconSettings />, title: 'SOC & NOC Services', desc: 'Continuous 24/7/365 active operations, threat prevention, and proactive network monitoring.', href: '/services/soc-noc' },
-  { icon: <IconCloud />, title: 'Cloud Networking', desc: 'Secure and flexible cloud integration and migration solutions.', href: '/services/cloud' },
-  { icon: <IconData />, title: 'Data Engineering', desc: 'Transforming raw data into actionable enterprise insights.', href: '/services/data-center' },
-  { icon: <IconSettings />, title: 'IT Management', desc: 'Proactive monitoring, maintenance, and managed IT services.', href: '/services' },
-  { icon: <IconZap />, title: 'Network Optimization', desc: 'Improving speed, performance, and long-term reliability.', href: '/services/networking' },
-  { icon: <IconTraining />, title: 'Training Programs', desc: 'Building future-ready networking and IT expertise.', href: '/training' },
-  { icon: <IconSolution />, title: 'Custom Solutions', desc: 'Tailored IT systems aligned precisely with your business goals.', href: '/contact' },
+  { icon: <IconSolution />, title: 'Custom Software Engineering', desc: 'Bespoke SaaS platforms, ERP systems, and scalable backend software for every industry.', href: '/services/software-development' },
+  { icon: <IconZap />, title: 'AI & Machine Learning', desc: 'Custom AI agents, LLM workflows, predictive analytics, and intelligent automation.', href: '/services/ai' },
+  { icon: <IconCloud />, title: 'Websites & Web Platforms', desc: 'High-converting Next.js websites, e-commerce storefronts, and interactive web portals.', href: '/services/software' },
+  { icon: <IconData />, title: 'Mobile App Development', desc: 'Native iOS, Android, and cross-platform applications built for speed and UX.', href: '/services/mobile-app' },
+  { icon: <IconSettings />, title: 'APIs, DevOps & Automation', desc: 'REST/GraphQL APIs, third-party integrations, and automated CI/CD cloud pipelines.', href: '/services/automation' },
+  { icon: <IconCloud />, title: 'Cloud Computing', desc: 'Scalable AWS and Azure cloud architectures, migrations, and managed hosting.', href: '/services/cloud' },
+  { icon: <IconSecurity />, title: 'Cybersecurity & SOC', desc: 'Zero-Trust security audits, threat mitigation, and 24/7 SOC/NOC protection.', href: '/services/security' },
+  { icon: <IconNetwork />, title: 'Enterprise Networking', desc: 'Resilient LAN/WAN architecture, SD-WAN, and high-availability data centers.', href: '/services/networking' },
+  { icon: <IconTraining />, title: 'SEO, Growth & Training', desc: 'Search engine optimization, digital marketing campaigns, and technical IT training.', href: '/services/seo' },
 ];
 
 const detailedServices = [
@@ -47,7 +47,7 @@ const detailedServices = [
     title: 'Network Infrastructure & Architecture',
     desc: 'We design and deploy high-performance network infrastructures tailored to enterprise demands. Our solutions ensure seamless connectivity, built-in redundancy, and long-term scalability across all environments.',
     features: ['Enterprise network design & topology', 'Routing, switching & wireless solutions', 'Structured cabling & hybrid setups', 'High availability & N+1 redundancy'],
-    img: '/server-rack.png',
+    img: '/bright-cloud-security.jpg',
     imgAlt: 'Network Infrastructure',
     imgLabel: 'Enterprise Networking',
     reverse: false,
@@ -58,7 +58,7 @@ const detailedServices = [
     title: 'Cybersecurity & SOC Services',
     desc: 'In high-density digital environments, security must be both physical and digital. Our SOC teams provide 24/7 monitoring and threat mitigation, ensuring your infrastructure is protected against every modern threat.',
     features: ['SOC as a Service (24/7 monitoring)', 'Next-Gen Firewall & IDS/IPS deployment', 'Vulnerability scanning & patch management', 'DDoS mitigation & data encryption'],
-    img: '/cyber-security.png',
+    img: '/bright-cloud-security.jpg',
     imgAlt: 'Cybersecurity SOC',
     imgLabel: 'Security Operations',
     reverse: true,
@@ -69,7 +69,7 @@ const detailedServices = [
     title: 'Cloud Networking & Migration',
     desc: 'We help enterprises seamlessly migrate to and manage multi-cloud environments. Our certified architects design secure, cost-optimized cloud networks with built-in disaster recovery and compliance.',
     features: ['Multi-cloud strategy & architecture', 'Secure cloud migration & integration', 'Cloud network performance tuning', 'Disaster recovery & business continuity'],
-    img: '/ai-data-hub.png',
+    img: '/bright-ai-automation.jpg',
     imgAlt: 'Cloud Networking',
     imgLabel: 'Cloud Infrastructure',
     reverse: false,
@@ -80,7 +80,7 @@ const detailedServices = [
     title: 'SOC & NOC Services',
     desc: 'We merge complete Security Operations Center (SOC) and Network Operations Center (NOC) functions to establish a real-time command, control, and response perimeter for both digital and physical infrastructure.',
     features: ['24/7/365 continuous network telemetry', 'Security Incident & Event Management (SIEM)', 'Proactive threat hunting & active forensics', 'Automated incident escalation & patching'],
-    img: '/web-dev-workspace.png',
+    img: '/bright-software-web.jpg',
     imgAlt: 'SOC & NOC Operations',
     imgLabel: 'Operations Command',
     reverse: true,
@@ -91,7 +91,7 @@ const detailedServices = [
     title: 'Operations Center (OCC) Dashboards',
     desc: 'A specialized infrastructure requires a specialized view. We build mission-critical web portals that provide real-time visibility into every aspect of your network — from individual rack power draw to global latency.',
     features: ['Real-time infrastructure monitoring portals', 'Custom network management interfaces', 'Automated incident reporting systems', 'Web-based command & control software'],
-    img: '/web-dev-workspace.png',
+    img: '/bright-software-web.jpg',
     imgAlt: 'OCC Dashboard',
     imgLabel: 'Monitoring & Control',
     reverse: false,
@@ -102,7 +102,7 @@ const detailedServices = [
     title: 'Mobile Network Ops (mNOC) Apps',
     desc: 'Manage your infrastructure from anywhere. Our mobile development team builds high-security, enterprise-grade applications specifically for network administrators who need real-time monitoring on the go.',
     features: ['Secure mNOC dashboard development', 'Real-time infrastructure alerting', 'Remote console & server management apps', 'Asset tracking & inventory mobile tools'],
-    img: '/mobile-app-studio.png',
+    img: '/bright-mobile-app.jpg',
     imgAlt: 'Mobile NOC App',
     imgLabel: 'Mobile Operations',
     reverse: true,
@@ -141,12 +141,12 @@ export default function ServicesPage() {
             <div className="svc-hero-text fade-up">
               <span className="section-tag why-tag mb-16">Our Services</span>
               <h1 className="svc-hero-title">
-                Enterprise Networking &amp; IT<br />
-                Solutions Built for <span className="highlight">Performance</span><br />
-                and <span className="highlight-blue">Security</span>
+                Full-Stack Software, AI &amp;<br />
+                Digital Solutions Built for <span className="highlight">Growth</span><br />
+                and <span className="highlight-blue">Scale</span>
               </h1>
               <p className="svc-hero-desc">
-                We design, secure, and optimize mission-critical IT infrastructure for modern businesses — ensuring reliability, scalability, and long-term growth.
+                From custom software, websites, mobile apps, and AI automation to APIs, cloud, and cybersecurity — we build and support technology for every industry.
               </p>
               <div className="hero-actions">
                 <Link href="/contact" className="btn-primary">Get a Free Consultation →</Link>
@@ -156,7 +156,7 @@ export default function ServicesPage() {
 
             <div className="svc-hero-visual fade-up">
               <div className="svc-hero-img-frame">
-                <img src="/server-rack.png" alt="Enterprise IT Infrastructure" className="svc-hero-img" />
+                <img src="/bright-software-web.jpg" alt="Full-Stack Software, Web & App Engineering" className="svc-hero-img" />
                 <div className="svc-hero-img-overlay" />
                 <div className="svc-floating-badge svc-badge-top">
                   <span className="svc-badge-icon" style={{ color: 'var(--blue)' }}><IconSecurity /></span>

@@ -55,19 +55,8 @@ export default function CustomSoftwareDevelopmentPage() {
               </div>
             </div>
             <div className="fade-up sp-hero-visual">
-              <div style={{ background: 'var(--navy)', padding: '30px', borderRadius: '24px', boxShadow: 'var(--shadow-lg)', color: '#fff', fontFamily: 'monospace', fontSize: '14px', position: 'relative' }}>
-                <div style={{ display: 'flex', gap: '8px', marginBottom: '20px' }}>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ff5f56' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#ffbd2e' }}></div>
-                  <div style={{ width: '12px', height: '12px', borderRadius: '50%', background: '#27c93f' }}></div>
-                </div>
-                <div style={{ color: 'var(--blue-light)' }}>// DigNep Custom Software Architecture</div>
-                <div style={{ marginTop: '10px' }}><span style={{ color: 'var(--green)' }}>class</span> BespokeSolution <span style={{ color: 'var(--blue-light)' }}>{ '{' }</span></div>
-                <div style={{ paddingLeft: '20px' }}>constructor() { '{' }</div>
-                <div style={{ paddingLeft: '40px' }}><span style={{ color: 'var(--green)' }}>this</span>.scalability = <span style={{ color: 'var(--blue-light)' }}>"Unlimited"</span>;</div>
-                <div style={{ paddingLeft: '40px' }}><span style={{ color: 'var(--green)' }}>this</span>.security = <span style={{ color: 'var(--blue-light)' }}>"Military-Grade"</span>;</div>
-                <div style={{ paddingLeft: '20px' }}>{ '}' }</div>
-                <div style={{ marginTop: '10px' }}>{ '}' }</div>
+              <div className="sp-hero-img-wrap">
+                <img src="/bright-software-web.jpg" alt="Custom Software Development" className="sp-hero-img" />
               </div>
             </div>
           </div>
@@ -99,7 +88,7 @@ export default function CustomSoftwareDevelopmentPage() {
           <div className="container">
             <div className="grid-split-hero">
               <div className="fade-up">
-                <img src="/web-dev-workspace.png" alt="Workspace" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
+                <img src="/bright-software-web.jpg" alt="Custom Software & Web Engineering" style={{ width: '100%', borderRadius: '32px', boxShadow: 'var(--shadow-lg)' }} />
               </div>
               <div className="fade-up text-left">
                 <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '30px' }}>Tailored to Your <span className="highlight">Business Workflow</span></h2>

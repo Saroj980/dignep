@@ -41,56 +41,56 @@ export default function Navbar() {
                   <div className="mega-menu-content">
                     <div className="mega-cols">
                       <div className="mega-col">
-                        <h4>Infrastructure</h4>
+                        <h4>Software, Web &amp; Apps</h4>
                         <ul>
                           <li>
-                            <Link href="/services/networking">
+                            <Link href="/services/software-development">
                               <span className="mega-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" y1="6" x2="6" y2="6"/><line x1="18" y1="18" x2="18" y2="18"/></svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
                               </span>
                               <div className="mega-text">
-                                <span className="mega-title">Networking & IT</span>
-                                <span className="mega-desc">Enterprise-grade network architecture.</span>
+                                <span className="mega-title">Custom Software Development</span>
+                                <span className="mega-desc">SaaS, ERPs &amp; bespoke business software.</span>
                               </div>
                             </Link>
                           </li>
                           <li>
-                            <Link href="/services/data-center">
+                            <Link href="/services/software">
                               <span className="mega-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="8" height="8" x="3" y="3" rx="2"/><rect width="8" height="8" x="13" y="3" rx="2"/><rect width="8" height="8" x="3" y="13" rx="2"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
                               </span>
                               <div className="mega-text">
-                                <span className="mega-title">Data Center Services</span>
-                                <span className="mega-desc">Tier-certified facility management.</span>
+                                <span className="mega-title">Websites &amp; Web Platforms</span>
+                                <span className="mega-desc">Next.js sites, portals &amp; e-commerce.</span>
                               </div>
                             </Link>
                           </li>
                           <li>
-                            <Link href="/services/security">
+                            <Link href="/services/mobile-app">
                               <span className="mega-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
                               </span>
                               <div className="mega-text">
-                                <span className="mega-title">Enterprise Security</span>
-                                <span className="mega-desc">Advanced SOC & threat protection.</span>
+                                <span className="mega-title">Mobile App Development</span>
+                                <span className="mega-desc">iOS, Android &amp; cross-platform apps.</span>
                               </div>
                             </Link>
                           </li>
                           <li>
-                            <Link href="/services/soc-noc">
+                            <Link href="/services/automation">
                               <span className="mega-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
                               </span>
                               <div className="mega-text">
-                                <span className="mega-title">SOC & NOC Services</span>
-                                <span className="mega-desc">24/7/365 active operations & monitoring.</span>
+                                <span className="mega-title">APIs, DevOps &amp; Automation</span>
+                                <span className="mega-desc">REST/GraphQL APIs &amp; CI/CD workflows.</span>
                               </div>
                             </Link>
                           </li>
                         </ul>
                       </div>
                       <div className="mega-col">
-                        <h4>Digital Solution & Cybersecurity</h4>
+                        <h4>AI, Cloud &amp; Digital Growth</h4>
                         <ul>
                           <li>
                             <Link href="/services/ai">
@@ -98,19 +98,30 @@ export default function Navbar() {
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
                               </span>
                               <div className="mega-text">
-                                <span className="mega-title">AI & Machine Learning</span>
-                                <span className="mega-desc">Predictive modeling & automation.</span>
+                                <span className="mega-title">AI &amp; Machine Learning</span>
+                                <span className="mega-desc">AI agents, LLMs &amp; smart automation.</span>
                               </div>
                             </Link>
                           </li>
                           <li>
                             <Link href="/services/cloud">
                               <span className="mega-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17.5 19c.6 0 1.1-.4 1.3-.9.2-.6 0-1.1-.4-1.3l-.9-.2c-.1-.7-.5-1.4-1-1.9-.5-.5-1.2-.9-1.9-1l-.2-.9c-.2-.4-.7-.6-1.3-.4-.5.2-.9.7-.9 1.3v.9c-.7.1-1.4.5-1.9 1-.5.5-.9 1.2-1 1.9l-.9.2c-.4.2-.6.7-.4 1.3.2.5.7.9 1.3.9h1v1c0 .6.4 1.1.9 1.3.6.2 1.1 0 1.3-.4l.2-.9c.7-.1 1.4-.5 1.9-1 .5-.5.9-1.2 1-1.9l.9-.2c.4-.2.6-.7.4-1.3-.2-.5-.7-.9-1.3-.9h-1V17.5c0-.6-.4-1.1-.9-1.3-.6-.2-1.1 0-1.3.4l-.2.9c-.7.1-1.4.5-1.9 1-.5.5-.9 1.2-1 1.9l-.9.2c-.4.2-.6.7-.4 1.3.2.5.7.9 1.3.9h1v1c0 .6.4 1.1.9 1.3.6.2 1.1 0 1.3-.4l.2-.9c.7-.1 1.4-.5 1.9-1 .5-.5.9-1.2 1-1.9l.9-.2z"/><path d="M12 12c-3.3 0-6 2.7-6 6"/><path d="M12 6c3.3 0 6 2.7 6 6"/><path d="M12 2c5.5 0 10 4.5 10 10s-4.5 10-10 10S2 17.5 2 12 6.5 2 12 2z"/></svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
                               </span>
                               <div className="mega-text">
                                 <span className="mega-title">Cloud Computing</span>
-                                <span className="mega-desc">Scalable multi-cloud deployments.</span>
+                                <span className="mega-desc">Scalable AWS &amp; Azure deployments.</span>
+                              </div>
+                            </Link>
+                          </li>
+                          <li>
+                            <Link href="/services/seo">
+                              <span className="mega-icon-box">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                              </span>
+                              <div className="mega-text">
+                                <span className="mega-title">SEO &amp; Growth</span>
+                                <span className="mega-desc">Rank higher and drive qualified leads.</span>
                               </div>
                             </Link>
                           </li>
@@ -125,63 +136,52 @@ export default function Navbar() {
                               </div>
                             </Link>
                           </li>
-                          <li>
-                            <Link href="/services/seo">
-                              <span className="mega-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-                              </span>
-                              <div className="mega-text">
-                                <span className="mega-title">SEO & Growth</span>
-                                <span className="mega-desc">Rank higher and drive qualified leads.</span>
-                              </div>
-                            </Link>
-                          </li>
                         </ul>
                       </div>
                       <div className="mega-col">
-                        <h4>Software & Automation</h4>
+                        <h4>Networking &amp; Security</h4>
                         <ul>
                           <li>
-                            <Link href="/services/software">
+                            <Link href="/services/security">
                               <span className="mega-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                               </span>
                               <div className="mega-text">
-                                <span className="mega-title">Software Engineering</span>
-                                <span className="mega-desc">Custom enterprise application dev.</span>
+                                <span className="mega-title">Cyber Security</span>
+                                <span className="mega-desc">Zero-Trust &amp; application protection.</span>
                               </div>
                             </Link>
                           </li>
                           <li>
-                            <Link href="/services/software-development">
+                            <Link href="/services/networking">
                               <span className="mega-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" y1="6" x2="6" y2="6"/><line x1="18" y1="18" x2="18" y2="18"/></svg>
                               </span>
                               <div className="mega-text">
-                                <span className="mega-title">Custom Software Development</span>
-                                <span className="mega-desc">Robust bespoke software solutions.</span>
+                                <span className="mega-title">Networking &amp; IT</span>
+                                <span className="mega-desc">Enterprise-grade network architecture.</span>
                               </div>
                             </Link>
                           </li>
                           <li>
-                            <Link href="/services/automation">
+                            <Link href="/services/data-center">
                               <span className="mega-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="8" height="8" x="3" y="3" rx="2"/><rect width="8" height="8" x="13" y="3" rx="2"/><rect width="8" height="8" x="3" y="13" rx="2"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
                               </span>
                               <div className="mega-text">
-                                <span className="mega-title">DevOps & Automation</span>
-                                <span className="mega-desc">Optimized CI/CD & cloud workflows.</span>
+                                <span className="mega-title">Data Center Services</span>
+                                <span className="mega-desc">Tier-certified server &amp; hub setup.</span>
                               </div>
                             </Link>
                           </li>
                           <li>
-                            <Link href="/services/mobile-app">
+                            <Link href="/services/soc-noc">
                               <span className="mega-icon-box">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
                               </span>
                               <div className="mega-text">
-                                <span className="mega-title">Mobile App Development</span>
-                                <span className="mega-desc">High performance native & hybrid apps.</span>
+                                <span className="mega-title">SOC &amp; NOC Services</span>
+                                <span className="mega-desc">24/7/365 active monitoring &amp; ops.</span>
                               </div>
                             </Link>
                           </li>

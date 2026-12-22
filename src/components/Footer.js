@@ -5,18 +5,18 @@ export default function Footer() {
   return (
     <footer id="footer">
       <div className="footer-intro">
-        <h2 className="footer-main-title">Building Global <span className="highlight-blue">Infrastructure</span></h2>
-        <p className="footer-subtext">Premier networking and IT solutions company delivering excellence across borders.</p>
+        <h2 className="footer-main-title">Building Intelligent <span className="highlight-blue">Software &amp; Systems</span></h2>
+        <p className="footer-subtext">Full-stack software, AI, web, mobile app, API, and cloud engineering for ambitious businesses in every industry.</p>
       </div>
 
       <div className="footer-links-grid">
         <div className="footer-col">
           <h4>Services</h4>
           <ul>
-            <li><a href="/services/networking">Networking & IT</a></li>
-            <li><a href="/services/security">Cyber Security</a></li>
-            <li><a href="/services/soc-noc">SOC & NOC Services</a></li>
-            <li><a href="/services/ai">AI & Machine Learning</a></li>
+            <li><a href="/services/software-development">Custom Software &amp; Web</a></li>
+            <li><a href="/services/ai">AI &amp; Machine Learning</a></li>
+            <li><a href="/services/mobile-app">Mobile Applications</a></li>
+            <li><a href="/services/cloud">Cloud, APIs &amp; Security</a></li>
           </ul>
         </div>
         <div className="footer-col">
@@ -61,7 +61,7 @@ export default function Footer() {
         <div className="footer-bottom-inner">
           <p>© {new Date().getFullYear()} DigNep Technologies. All rights reserved.</p>
           <div className="status-indicator">
-            <span className="dot"></span> Digital Infrastructure: Optimized
+            <span className="dot"></span> All Systems &amp; Services: Operational
           </div>
         </div>
       </div>

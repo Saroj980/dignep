@@ -62,7 +62,7 @@ export default function DataCenterServicePage() {
               </div>
               <div className="fade-in-right dc-visual" style={{ position: 'relative' }}>
                 <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '32px', padding: '40px', position: 'relative', overflow: 'hidden', boxShadow: '0 20px 50px rgba(0,0,0,0.05)' }}>
-                  <img src="/hero-data-centre.png" alt="Data Center" style={{ width: '100%', borderRadius: '16px' }} />
+                  <img src="/bright-cloud-security.jpg" alt="Data Center" style={{ width: '100%', borderRadius: '16px' }} />
                 </div>
               </div>
             </div>
